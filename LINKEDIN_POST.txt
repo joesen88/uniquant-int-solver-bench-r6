@@ -1,0 +1,7 @@
+Round 6 of "Fight against Float" is live! (O1 Register Allocation, 0 drift, Lean 4 0 sorry)
+
+1D (2M steps): 22.25 ms (4.56x vs R5 | 317.3x vs Float64 | Drift: 0)
+2D (100k steps): 19.79 ms (5.72x vs R5 | 475.6x vs Float64 | Drift: 0)
+
+Built together with Gemini as my AI engineering and Lean 4 formalization partner. Repo link in first comment!
+#AI #Python #Benchmarking #PerformanceEngineering #Lean4
